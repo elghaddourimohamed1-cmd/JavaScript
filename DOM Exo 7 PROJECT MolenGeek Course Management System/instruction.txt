@@ -1,0 +1,118 @@
+# PROJECT MolenGeek Course Management System
+
+HTML
+
+Create a page containing:
+
+- A <form>
+- An input for the Course Name
+- An input for the Coach Name
+- A <select> containing:
+    - Front-End
+    - Back-End
+    - AI
+    - Cybersecurity
+- An "Add Course" button
+- A search input
+- A <ul> to display all courses
+- A paragraph displaying:
+
+Total Courses: 0
+
+
+Tasks
+
+1.Prevent the page from refreshing when the form is submitted.
+
+
+2.Validate all fields:
+
+- Cannot be empty.
+- Course Name: minimum 3 characters, maximum 30.
+- Coach Name: minimum 3 characters, maximum 20.
+
+
+3.If a course with the same name already exists:
+
+Display:
+
+Course already exists.
+
+Do not add it.
+
+4.Create a new course card displaying:
+
+- Course Name
+- Coach Name
+- Category
+- Status: Open
+
+5.Every course must contain four buttons:
+
+- Open / Close
+- Edit
+- Details
+- Delete
+
+
+6.When Open / Close is clicked:
+
+Open becomes Closed.
+
+Closed becomes Open.
+
+Also change the card style depending on the status.
+
+
+7.When Edit is clicked:
+
+Allow the user to modify:
+
+- Course Name
+- Coach Name
+
+Update the displayed information.
+
+8.When Details is clicked:
+
+Display an alert containing:
+
+Course Name
+Coach Name
+Category
+Status
+
+
+9.When Delete is clicked:
+
+Remove the course from the page.
+
+
+10.Create a search input.
+
+While the user types:
+
+Display only the courses whose names match the search.
+
+
+11.Display:
+
+Total Courses: X
+
+Update the counter after every Create and Delete operation.
+
+
+12.If there are no courses remaining:
+
+Display:
+
+No courses available.
+
+
+13.Display statistics:
+
+Open Courses: X
+
+Closed Courses: X
+
+Update these values automatically every time a course changes status.

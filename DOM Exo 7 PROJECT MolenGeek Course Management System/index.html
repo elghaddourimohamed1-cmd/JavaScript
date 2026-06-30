@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>DOM Exo 7 PROJECT MolenGeek Course Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px auto;
+            max-width: 600px;
+            padding: 0 20px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+        }
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        input, select, button {
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .search-container {
+            margin-bottom: 20px;
+        }
+        .search-container input {
+            width: 100%;
+            box-sizing: border-box;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        p {
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Course Directory</h1>
+    <form id="courseForm">
+        <div class="form-group">
+            <label for="courseName">Course Name</label>
+            <input type="text" id="courseName" placeholder="e.g., JavaScript Basics">
+        </div>
+        <div class="form-group">
+            <label for="coachName">Coach Name</label>
+            <input type="text" id="coachName" placeholder="e.g., Alex Johnson">
+        </div>
+        <div class="form-group">
+            <label for="courseCategory">Category</label>
+            <select id="courseCategory">
+                <option value="" disabled selected>-- Select a Track --</option>
+                <option value="Front-End">Front-End</option>
+                <option value="Back-End">Back-End</option>
+                <option value="AI">AI</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+            </select>
+        </div>
+        <button type="submit">Add Course</button>
+    </form>
+    <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Search courses by name or coach...">
+    </div>
+    <ul id="courseList"></ul>
+    <p>Total Courses: <span id="totalCount">0</span></p>
+
+    <script src="./javascript.js"></script>
+</body>
+</html>
