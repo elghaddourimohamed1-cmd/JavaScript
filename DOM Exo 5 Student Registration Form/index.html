@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Exo 5 Student Registration Form</title>
+    <style>
+        body {
+            background-color: black;
+            color: rgb(111, 235, 111);
+        }
+    </style>
+</head>
+<body>
+<h1>Student Registration</h1>
+
+<form id="studentForm">
+<input type="text" id="studentName" placeholder="Student Name">
+<button type="submit">Add Student</button>
+<button id="clearAllBtn" type="button">clear</button>
+</form>
+<p id="total">Total Students: 0</p>
+<div><p id="input-warning" class="warning">Please enter a student name</p></div>
+<div><p class="liveTyping"></p></div>
+<ul id="students"></ul> 
+    <script src="./javascript.js"></script>
+</body>
+</html>
